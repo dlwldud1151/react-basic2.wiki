@@ -13,6 +13,7 @@ fetch로 비동기 통신을 구현할 수 있다.
 이때 발생할 에러를 방지하기 위해 함수에 동기적인 기능을 추가할 수 있다.     
 async와 await 문법을 사용하여 동기적으로 구성할 코드 부분에 추가한다.
 
+### 코드로 개념 정리 
 ```javascript
 class FetchGet extends Component{
     componentDidMount = async () => {
