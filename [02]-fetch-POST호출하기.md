@@ -14,9 +14,9 @@ class FetchPost extends Component{
         const response = await fetch('http://date.jsontest.com/', {
             method: 'POST',
             headers:{
-                'Content-Type' : 'application/json'
+                'Content-Type' : 'application/json'    //'Content-Type'변수 고정. json 형태의 데이터 사용
             },
-            body:{a:"react", b:200}
+            body:{a:"react", b:200}         // json 형태의 전송할 데이터 
         });
         const body = await response.json();
         alert(body.date)
