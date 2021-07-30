@@ -12,13 +12,13 @@ fetch로 비동기 통신을 구현할 수 있다.
 async와 await 문법을 사용하여 동기적으로 구성할 코드 부분에 추가한다.
 
 ```javascript
-function FetchGet(){
-    useEffect(async()=>{
-        const response = await fetch('http://date.jsontest.com/'); //get 방식으로 데이터 호출
-        const body = await response.json(); //json 데이터를 사용가능한 형태로 변환
+class FetchGet extends Component{
+    componentDidMount = async () => {
+        const response = await fetch('http://date.jsontest.com/');  //get 방식으로 데이터 호출
+        const body = await response.json();   //json 데이터를 사용가능한 형태로 변환
         alert(body.date);
-    }) 
-    return(
+    }
+    return(){
         <h3>get 호출해보기</h3>
-    )
+    }
 }
