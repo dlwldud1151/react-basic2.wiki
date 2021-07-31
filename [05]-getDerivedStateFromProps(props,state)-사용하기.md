@@ -1,7 +1,7 @@
 - getDerivedStateFromProps(props,state) 함수는 constructor() 함수 다음으로 실행된다.    
 컴포넌트가 새로운 props를 받게 됐을 때 state를 변경해준다.
 
-- 영어...:smile:    
+- 영어...:smile:        
     derive A from B    
     B로부터 A를 얻다
 
