@@ -13,6 +13,7 @@ class ConstructorEx extends Component {
         console.log('construcor Call');
     }
     render(){
+        console.log('render Call');
         return(
             <h2>[THIS IS CONSTRUCTOR FUNCTION]</h2>
         )
