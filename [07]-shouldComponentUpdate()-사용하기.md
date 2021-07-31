@@ -2,7 +2,7 @@
 변경이란? props나 state의 변경을 의미
 
 - 📝 shouldComponentUpdate() 함수를 이용하여 props나 state 변수가 변경될 때마다 render()함수를    
-재실행해 화면을 재구성할 수 있다. 
+재호출해 화면을 재구성할 수 있다. 
 
 ### 코드로 개념 정리 
 ```javascript
