@@ -10,7 +10,7 @@ class ConstructorEx extends Component {
     constructor(props){ //생명주기 함수 중 가장 먼저 실행. 1번만 호출
         super(props);  //가장 위에 호출 
         this.state = {};  //state 선언
-        console.log('construcor Call');
+        console.log('construcor Call'); // render보다 먼저 호출
     }
     render(){
         console.log('render Call');
