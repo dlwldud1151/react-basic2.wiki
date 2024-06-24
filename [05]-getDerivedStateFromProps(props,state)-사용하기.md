@@ -1,4 +1,4 @@
-#### 영어...:smile:    
+#### 영어...🥹
     derive A from B        
     B로부터 A를 얻다
 
